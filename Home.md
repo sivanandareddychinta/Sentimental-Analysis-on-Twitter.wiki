@@ -1,4 +1,4 @@
-                                       SENTIMENTAL ANALYSIS ON TWITTER TWEETS
+                               SENTIMENTAL ANALYSIS ON TWITTER TWEETS
 
 **SENTIMENT ANALYSIS:**
 
@@ -9,7 +9,7 @@ A common use case for this technology is to discover how people feel about a par
 
 It is useful in many industries like film industry etc.
 Opinion of the mass is important. Political party may want to know whether people support their program or not.
-Before investing into a company,one can leverage the sentiment of the people for the company to find out where it stands.
+Before investing into a company, one can leverage the sentiment of the people for the company to find out where it stands.
 A company might want find out there views of its products.
 In today’s world, Social Networking website like Twitter, Fb, Tumbler, etc. plays a very significant role. Twitter is a micro blogging platform which provides a tremendous amount of data which can be used for various applications of Sentiment Analysis like predictions, reviews, elections, marketing, etc. Sentiment Analysis is a process of extracting information from large amount of data, and classifies them into different classes called sentiments.
 Sentiment analysis deals with identifying and classifying opinions or sentiments expressed in source text. Social media is generating a vast amount of sentiment rich data in the form of tweets, status updates, blog posts etc. Sentiment analysis of this user generated data is very useful in knowing the opinion of the crowd. Twitter sentiment analysis is difficult compared to general sentiment analysis due to the presence of slang words and misspellings. The maximum limit of characters that are allowed in Twitter is 140.
