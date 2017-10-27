@@ -1,4 +1,4 @@
-                               SENTIMENTAL ANALYSIS ON TWITTER TWEETS
+                             SENTIMENTAL ANALYSIS ON TWITTER TWEETS
 
 **SENTIMENT ANALYSIS:**
 
@@ -19,28 +19,30 @@ Sentiment analysis deals with identifying and classifying opinions or sentiments
 
 Twitter is a micro blogging platform where anyone can read or write short messages which are called as tweets. The amount of data accumulated on twitter is very huge. This data is unstructured and written in natural language. Twitter Sentimental Analysis is the process of accessing tweets for a particular topic and predicts the sentiment of these tweets as positive, negative or neutral with the help of machine learning.
 
-ABSTRACT**
+**ABSTRACT:**
+
 In today’s world, Social Networking website like Twitter, Fb, Tumbler, etc. plays a very significant role. Twitter is a micro blogging platform which provides a tremendous amount of data which can be used for various applications of Sentiment Analysis like predictions, reviews, elections, marketing, etc. Sentiment Analysis is a process of extracting information from large amount of data, and classifies them into different classes called sentiments.
 
-PROCESS**
+**PROCESS:**
 
 ----> Taking sentiment analysis into consideration tweets will checked that users post on Specific Topic.
 
----->Using Tweet API we will be Searching on Particular topic which is tweetd on particular topic by each and every individual
+----> Using Tweet API we will be Searching on Particular topic which is tweeted on particular topic by each and every individual.
 
------>Run a search for users similar to find people button on Twitter.com, the same results return by people search on twitter.com by using API.
+----> Run a search for users similar to find people button on Twitter.com, the same results return by people search on twitter.com by using API.
 
 ----> Tweets will be verified word to word so that it will give result about the tweet whether it is positive or negative or neutral.
 
------> polarity will be looking after this and if there increases more than 1.0 then it will be treated as positive else negative.
+----> polarity will be looking after this and if there increases more than 1.0 then it will be treated as positive else negative.
 
 
-LIBRARIES USED
+**LIBRARIES USED:**
 
-## TEXT BLOB**
+**TEXT BLOB**
+
 Text Blob is text processing Python library. The sentiment property returns a named tuple of the form Sentiment (polarity, subjectivity). The polarity score is a float within the range [-1.0, 1.0]. The subjectivity is a float within the range [0.0, 1.0] where 0.0 is very objective and 1.0 is very subjective.
 
-TWEEPY**
+**TWEEPY**
 
 Tweepy is a Python 2.6, 2.7, and 3.x library for accessing Twitter. It provides access to all Twitter RESTful API methods, including reading and posting of tweets. 
 
